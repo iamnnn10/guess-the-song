@@ -31,7 +31,7 @@
   if (!key) return say('This game is private', 'Open it with the full link you were sent.');
   let data;
   try {
-    const r = await fetch('game.bin?c1ef1c7e');
+    const r = await fetch('game.bin?4da756c6');
     if (!r.ok) throw 0;
     data = await r.arrayBuffer();
   } catch { return say('The game didn’t load', 'Check your connection and reload the page.'); }
